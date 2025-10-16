@@ -1,0 +1,84 @@
+.container{
+    /* display:flex;
+    flex-wrap: wrap; */
+    width: 722px;
+    height:667px;
+    /* border: 2px solid; */
+    margin-left: 390px;
+    margin-top:30px;
+}
+.row1{
+    height:80px;
+    border: 2px solid;
+display:flex;
+
+}
+.child{
+    width:87px;
+    height:80px;
+    border: 2px solid; 
+}
+.row2{
+    height:80px;
+    border: 2px solid;
+display:flex;
+}
+.row3{
+    height:80px;
+    border: 2px solid;
+display:flex;
+}
+.row4{
+    height:80px;
+    border: 2px solid;
+display:flex;
+}
+.row5{
+    height:80px;
+    border: 2px solid;
+display:flex;
+}
+.row6{
+    height:80px;
+    border: 2px solid;
+display:flex;
+}
+.row7{
+    height:80px;
+    border: 2px solid;
+display:flex;
+}
+.row8{
+    height:80px;
+    border: 2px solid;
+display:flex;
+}
+.row1 .child:nth-child(even){
+    background-color: black;
+}
+.row2 .child:nth-child(odd){
+background-color: black;
+}
+.row3 .child:nth-child(even){
+    background-color: black;
+}
+.row4 .child:nth-child(odd){
+background-color: black;
+}
+.row5 .child:nth-child(even){
+    background-color: black;
+}
+.row6 .child:nth-child(odd){
+background-color: black;
+}
+.row7 .child:nth-child(even){
+    background-color: black;
+}
+.row8 .child:nth-child(odd){
+background-color: black;
+}
+img{
+   margin-top:15px;
+   margin-left: 15px;
+}
+
